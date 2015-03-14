@@ -1,3 +1,4 @@
 # Legend of Mir
 
-[Link to the destination](NPC-Commands)
+[NPC Commands](NPC-Commands)
+[Player Commands](Player-Commands)
