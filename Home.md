@@ -1,1 +1,1 @@
-For in depth guides and tutorials about the files visit our [Wiki](http://mir2wiki.com)
+For in depth guides and tutorials about the files visit our [Wiki](http://wiki.mironline.co.uk/Main_Page)
